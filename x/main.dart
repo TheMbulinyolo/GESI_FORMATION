@@ -1,5 +1,5 @@
 
-List <String> prenoms = ["Jeremie", "Bertin", "Joseph" ];
+List <String> prenoms = ["Jeremie", "Bertin", "Joseph","Aurelie" ];
 
 void main(){
   prenoms.removeWhere((item) => item.length > 6);
